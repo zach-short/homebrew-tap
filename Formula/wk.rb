@@ -1,17 +1,17 @@
 class Wk < Formula
   desc "Warm git worktrees for parallel agents, and cleanup of finished ones"
   homepage "https://github.com/zach-short/wk"
-  version "0.5.0"
+  version "0.5.1"
 
   depends_on :macos
 
   on_arm do
-    url "https://github.com/zach-short/wk/releases/download/v0.5.0/wk_0.5.0_darwin_arm64.tar.gz"
-    sha256 "989cb4337fcf108e18f1840cdd946c9a6a5f5ce35b8bd01c473294353964e3cf"
+    url "https://github.com/zach-short/wk/releases/download/v0.5.1/wk_0.5.1_darwin_arm64.tar.gz"
+    sha256 "e74fcf2c1da0c3813ebfe2c7d7ce342f027b6c56cc20374e7caf0da8e2a163d9"
   end
   on_intel do
-    url "https://github.com/zach-short/wk/releases/download/v0.5.0/wk_0.5.0_darwin_amd64.tar.gz"
-    sha256 "8617297d816e8eba2de649297543efcd7feea24f141e29da9f9a505db8bbe89e"
+    url "https://github.com/zach-short/wk/releases/download/v0.5.1/wk_0.5.1_darwin_amd64.tar.gz"
+    sha256 "39f481742f71ed485e3acae0a9dbbc2b07dbdd16f8a9f8fd95161e6f89d52da3"
   end
 
   def install
